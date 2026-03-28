@@ -1,0 +1,9 @@
+"" 
+/build/
+
+# Ignorar arquivos temporários
+*.log
+*.tmp
+
+# Ignorar configurações locais do VSCode
+.vscode/

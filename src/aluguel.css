@@ -1,0 +1,108 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #ff6b6b;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+header p a {
+    color: white;
+    text-decoration: underline;
+}
+
+main {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.brinquedo-card {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    width: 250px;
+    margin: 15px;
+    text-align: center;
+    padding: 15px;
+    overflow: hidden;
+}
+
+.foto-brinquedo {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px 10px 0 0;
+    margin-bottom: 10px;
+}
+
+.brinquedo-card h2 {
+    color: #333;
+}
+
+.brinquedo-card p {
+    font-size: 18px;
+    color: #555;
+}
+
+.brinquedo-card button {
+    padding: 10px 20px;
+    background-color: #ff6b6b;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.brinquedo-card button:hover {
+    background-color: #ff4b4b;
+}
+
+.checkout-card {
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    padding: 20px;
+    margin: 20px;
+    width: 300px;
+}
+
+.checkout-card h2 {
+    color: #ff6b6b;
+    margin-bottom: 15px;
+}
+
+.checkout-card ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 15px;
+}
+
+.checkout-card ul li {
+    padding: 5px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.checkout-card button {
+    padding: 12px 25px;
+    background-color: #ff6b6b;
+    border: none;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.checkout-card button:hover {
+    background-color: #ff4757;
+}
